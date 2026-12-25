@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kodlama.btrehberilab.com.tr/sitemap.xml
