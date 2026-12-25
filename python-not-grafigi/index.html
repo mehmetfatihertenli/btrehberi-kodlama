@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Not grafiği | Python | BT Rehberi Lab</title>
+<meta name="description" content="Notlarını listeye koy, ortalamanı bul, ekrana çubuk grafik çiz. Liste ve fonksiyon.">
+<link rel="canonical" href="https://kodlama.btrehberilab.com.tr/python-not-grafigi/">
+<meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="BT Rehberi Lab">
+<meta property="og:title" content="Not grafiği | Python | BT Rehberi Lab"><meta property="og:description" content="Notlarını listeye koy, ortalamanı bul, ekrana çubuk grafik çiz. Liste ve fonksiyon.">
+<meta property="og:url" content="https://kodlama.btrehberilab.com.tr/python-not-grafigi/"><meta property="og:image" content="https://kodlama.btrehberilab.com.tr/python-not-grafigi/kapak.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#2f594e">
+<link rel="icon" href="../tema/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../tema/stil.css">
+<link rel="stylesheet" href="../tema/ders.css">
+</head>
+<body class="videolar ders" data-dil="Python">
+<a class="atla" href="#liste">Çalışmaya geç</a>
+<header class="ust"><a class="logo" data-klasor="btrehberi-vitrin" href="https://btrehberilab.com.tr/"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="9" width="22" height="22" rx="4" fill="#fff"/><g stroke="#e3b65c" stroke-width="3" stroke-linecap="round"><path d="M14 3v4M20 3v4M26 3v4M14 33v4M20 33v4M26 33v4M3 14h4M3 20h4M3 26h4M33 14h4M33 20h4M33 26h4"/></g><path d="M17 15l8 5-8 5z" fill="#ef7d57" stroke="#ef7d57" stroke-width="1.500" stroke-linejoin="round"/></svg><span>BT&nbsp;Rehberi&nbsp;Lab</span></a><nav class="siteler" aria-label="Siteler"><a class="ev" data-klasor="btrehberi-vitrin" href="https://btrehberilab.com.tr/" aria-label="Ana sayfa" title="Ana sayfa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 11.500 12 4l8.500 7.500M6 9.500V20h4.500v-5.500h3V20H18V9.500"/></svg></a><a data-klasor="btrehberi-uygulamalar" href="https://uygulamalar.btrehberilab.com.tr/">Uygulamalar</a><a data-klasor="btrehberi-sinifpanosu" href="https://sinifpanosu.btrehberilab.com.tr/">Sınıf panosu</a><a data-klasor="btrehberi-yapayzeka" href="https://yapayzeka.btrehberilab.com.tr/">Yapay zekâ</a><a data-klasor="btrehberi-araclar" href="https://araclar.btrehberilab.com.tr/">Araçlar</a><a data-klasor="btrehberi-kodlama" href="https://kodlama.btrehberilab.com.tr/" aria-current="page">Kodlama</a><a data-klasor="btrehberi-vitrin/oyunlar" href="https://btrehberilab.com.tr/oyunlar/">Oyunlar</a></nav><a class="yt" data-klasor="btrehberi-vitrin/videolar" href="https://btrehberilab.com.tr/videolar/"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5"/><path d="M11 5.500v9l8-4.500z"/></svg>Videolar</a></header>
+<div class="vbas"><div><h1>Not grafiği</h1><p>Notlarını listeye koy, ortalamanı bul, ekrana çubuk grafik çiz. Liste ve fonksiyon.</p><p class="kunye">Python, 8. ve 9. sınıf, 1 ders</p></div></div>
+<main id="liste"><div class="liste yazi">
+<div class="cift"><section><h2>Ne öğreneceksin?</h2><ul><li>Liste birden çok bilgiyi tek adla tutar.</li><li>Fonksiyon bir işi paketler, istediğin kadar çağırırsın.</li><li>Bir yazıyı sayıyla çarparsan o kadar tekrar eder.</li></ul></section><section><h2>Ne gerekli?</h2><ul><li>Bu sayfa yeter. Kod burada çalışır.</li></ul></section></div>
+<h2 id="kodb">Kod</h2><p>Kodu değiştirebilirsin. Bozarsan “Başa al” ilk hâline döndürür.</p><div class="py"><textarea id="kod" spellcheck="false" autocapitalize="off" autocomplete="off" aria-labelledby="kodb">dersler = [&quot;Matematik&quot;, &quot;Türkçe&quot;, &quot;Fen&quot;, &quot;Bilişim&quot;, &quot;İngilizce&quot;]
+notlar = [70, 85, 60, 95, 80]
+
+def ortalama(liste):
+    return sum(liste) / len(liste)
+
+for i in range(len(dersler)):
+    cubuk = &quot;#&quot; * (notlar[i] // 5)
+    print(dersler[i].ljust(10), cubuk, notlar[i])
+
+ort = ortalama(notlar)
+print()
+print(&quot;Ortalama:&quot;, round(ort, 1))
+
+for i in range(len(dersler)):
+    if notlar[i] &lt; ort:
+        print(dersler[i], &quot;ortalamanın altında&quot;)</textarea><div class="dugmeler"><button class="ana" id="calistir" type="button">Çalıştır</button><button class="ikinci" id="dur" type="button" hidden>Durdur</button><button class="ikinci" id="basa" type="button">Başa al</button></div><div class="cikti"><div id="cizim" hidden></div><pre id="yaz" role="log" aria-label="Program çıktısı">Çıktı burada görünecek.</pre><form id="gir" hidden><label for="girdi" id="soru"></label><input id="girdi" autocomplete="off" autocapitalize="off"><button class="ana" type="submit">Gönder</button></form></div></div>
+<h2>Adım adım</h2><ol><li>Çalıştır ve grafiğe bak.</li><li>Dersleri ve notları kendine göre değiştir. İki liste aynı uzunlukta olmalı.</li><li>Listeye altıncı dersi ekle. Başka bir satırı değiştirmen gerekti mi?</li><li>“not // 5” yerine “not // 10” yap, ne değişti?</li></ol>
+
+<h2>Neden böyle çalışıyor?</h2><p>Program kaç ders olduğunu bilmez, len ile sorar. Bu yüzden 5 ders için de 50 ders için de aynı kod çalışır. Büyük veriyle çalışan programlar da aynı düşünceyle yazılır.</p>
+<h2>Şimdi sıra sende</h2><ul><li>En yüksek ve en düşük notu bul (max ve min işine yarar).</li><li>Ders ve notları kullanıcıdan al.</li><li>Grafiği en yüksek nottan en düşüğe sırala.</li></ul>
+<p class="gecis"><a data-klasor="btrehberi-kodlama" href="../">Bütün çalışmalar</a><a class="ana" href="../python-kelimeyi-bul/">Sıradaki: Kelimeyi bul</a></p>
+</div></main>
+<footer class="altbilgi"><div class="ab">
+<div class="kim"><a class="logo" data-klasor="btrehberi-vitrin" href="https://btrehberilab.com.tr/"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="9" width="22" height="22" rx="4" fill="#fff"/><g stroke="#e3b65c" stroke-width="3" stroke-linecap="round"><path d="M14 3v4M20 3v4M26 3v4M14 33v4M20 33v4M26 33v4M3 14h4M3 20h4M3 26h4M33 14h4M33 20h4M33 26h4"/></g><path d="M17 15l8 5-8 5z" fill="#ef7d57" stroke="#ef7d57" stroke-width="1.500" stroke-linejoin="round"/></svg><span>BT&nbsp;Rehberi&nbsp;Lab</span></a><p>Ortaokul ve lise bilişim dersleri için tarayıcıda açılan uygulamalar, kısa videolar ve kodlama çalışmaları.</p></div>
+<nav aria-label="Bölümler"><h2>Bölümler</h2><ul><li><a data-klasor="btrehberi-uygulamalar" href="https://uygulamalar.btrehberilab.com.tr/">Uygulamalar</a></li><li><a data-klasor="btrehberi-sinifpanosu" href="https://sinifpanosu.btrehberilab.com.tr/">Sınıf panosu</a></li><li><a data-klasor="btrehberi-yapayzeka" href="https://yapayzeka.btrehberilab.com.tr/">Yapay zekâ</a></li><li><a data-klasor="btrehberi-araclar" href="https://araclar.btrehberilab.com.tr/">Araçlar</a></li><li><a data-klasor="btrehberi-kodlama" href="https://kodlama.btrehberilab.com.tr/" aria-current="page">Kodlama</a></li><li><a data-klasor="btrehberi-vitrin/oyunlar" href="https://btrehberilab.com.tr/oyunlar/">Oyunlar</a></li><li><a data-klasor="btrehberi-vitrin/videolar" href="https://btrehberilab.com.tr/videolar/">Videolar</a></li></ul></nav>
+<nav aria-label="Site hakkında"><h2>Site hakkında</h2><ul><li><a data-klasor="btrehberi-vitrin/hakkimizda" href="https://btrehberilab.com.tr/hakkimizda/">Hakkımızda</a></li><li><a data-klasor="btrehberi-vitrin/kullanim-kosullari" href="https://btrehberilab.com.tr/kullanim-kosullari/">Kullanım koşulları</a></li><li><a data-klasor="btrehberi-vitrin/gizlilik" href="https://btrehberilab.com.tr/gizlilik/">Gizlilik</a></li><li><a data-klasor="btrehberi-vitrin/yardim" href="https://btrehberilab.com.tr/yardim/">Yardım</a></li><li><a data-klasor="btrehberi-vitrin/site-haritasi" href="https://btrehberilab.com.tr/site-haritasi/">Site haritası</a></li><li><a data-klasor="btrehberi-vitrin/iletisim" href="https://btrehberilab.com.tr/iletisim/">İletişim</a></li></ul></nav>
+<div class="takip"><h2>Yeni videolar ve duyurular için takip et</h2><a href="https://www.instagram.com/btrehberilab/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.2 6.8v.01"/></svg>Instagram</a><a href="https://www.youtube.com/@btrehberilab" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10.5 9.2v5.600l4.5-2.8z"/></svg>YouTube</a></div>
+<p class="son"><span>© 2026 BT Rehberi Lab</span><span>BT Rehberi Lab bağımsız bir eğitim sitesidir. Millî Eğitim Bakanlığının resmî ürünü, hizmeti ya da temsilcisi değildir.</span></p>
+</div></footer>
+<script>if(location.protocol==='file:')document.querySelectorAll('[data-klasor]').forEach(function(a){a.href='../../'+a.dataset.klasor+'/index.html'});(function(n){var a=n&&n.querySelector('[aria-current]');if(a)n.scrollLeft=a.offsetLeft-n.offsetLeft-(n.clientWidth-a.offsetWidth)/2})(document.querySelector('.siteler'))</script>
+<script src="../tema/skulpt.min.js" defer></script><script src="../tema/skulpt-stdlib.js" defer></script><script src="../tema/ders.js" defer></script>
+</body>
+</html>
