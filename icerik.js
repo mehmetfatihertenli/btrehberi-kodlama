@@ -12,6 +12,7 @@
 // Kartta resim çıksın istersen klasörüne kapak.jpg koy (1280x800) ve satıra ekle: resim: 'ornek-klasor/kapak.jpg'
 
 window.ICERIK = [
+  {ad: "Online kodlama", aciklama: "Blokları diz, arabayı bitiş bayrağına sür. 100 bölüm, altı 3B dünya. Bölüm geçtikçe garajda yeni parçalar açılır.", adres: "online-kodlama/", konu: "Online", resim: "online-kodlama/kapak.jpg"},
   {ad: "Dans eden panda", aciklama: "Panda yürüsün, zıplasın, ritim tutsun. Sıralama ve döngüyle ilk animasyonun. 5. sınıf.", adres: "mblock-dans-eden-panda/", konu: "mBlock", resim: "mblock-dans-eden-panda/kapak.jpg"},
   {ad: "Meyve yakala", aciklama: "Gökten düşen elmaları sepetle yakala, puan topla. Değişken ve rastgele sayı. 5. ve 6. sınıf.", adres: "mblock-meyve-yakala/", konu: "mBlock", resim: "mblock-meyve-yakala/kapak.jpg"},
   {ad: "Labirentten çık", aciklama: "Ok tuşlarıyla labirentte ilerle, duvara değersen başa dön. Koşul ve renk algılama. 6. sınıf.", adres: "mblock-labirent/", konu: "mBlock", resim: "mblock-labirent/kapak.jpg"},
